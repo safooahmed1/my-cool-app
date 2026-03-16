@@ -1,0 +1,9 @@
+2026-03-16 20:04:03.622 [info] Started local extension host with pid 426129.
+2026-03-16 20:04:05.418 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-16 20:04:06.365 [info] Settings Sync: Account status changed from uninitialized to available
+2026-03-16 20:04:07.516 [info] [perf] Render performance baseline is 35ms
+2026-03-16 20:39:56.687 [error] [DefaultAccount] request: error Offline: Offline https://api.github.com/copilot_internal/v2/token
+2026-03-16 20:39:56.702 [error] [DefaultAccount] request: error Offline: Offline https://api.github.com/copilot_internal/v2/token
+2026-03-16 20:39:56.713 [error] [DefaultAccount] request: error Offline: Offline https://api.github.com/copilot_internal/v2/token
+2026-03-16 20:39:56.735 [error] [DefaultAccount] request: error Offline: Offline https://api.github.com/copilot_internal/v2/token
+2026-03-16 20:41:43.624 [warning] [LM] Failed to request chat control data Offline

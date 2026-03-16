@@ -1,0 +1,38 @@
+{
+    "workbench.iconTheme": "symbols",
+    "workbench.activityBar.location": "top",
+    "breadcrumbs.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.minimap.enabled": false,
+    "workbench.colorTheme": "lemon blood",
+    "editor.fontSize": 17,
+    "editor.tabSize": 2,
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "workbench.productIconTheme": "fluent-icons",
+    "workbench.editor.editorActionsLocation": "hidden",
+    "window.menuBarVisibility": "compact",
+    "window.commandCenter": false,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "spotify.showLyricsButton": false,
+    "spotify.showMuteUnmuteVolumeButton": false,
+    "spotify.showNextButton": false,
+    "spotify.showSignOutButton": false,
+    "spotify.showSignInButton": false,
+    "spotify.showPreviousButton": false,
+    "spotify.showPlayPauseButton": false,
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "workbench.layoutControl.enabled": false,
+    "[jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'Droid Sans Mono', monospace"
+}

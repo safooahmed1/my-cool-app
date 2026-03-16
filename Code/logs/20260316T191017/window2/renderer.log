@@ -1,0 +1,5 @@
+2026-03-16 19:15:36.972 [info] Started local extension host with pid 400647.
+2026-03-16 19:15:39.055 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-16 19:15:40.161 [info] Settings Sync: Account status changed from uninitialized to available
+2026-03-16 19:15:40.899 [info] [perf] Render performance baseline is 68ms
+2026-03-16 19:33:54.960 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

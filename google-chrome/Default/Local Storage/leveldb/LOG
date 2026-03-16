@@ -1,0 +1,18 @@
+2026/03/16-20:03:40.888 5 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/Local Storage/leveldb/MANIFEST-000001
+2026/03/16-20:03:40.898 5 Recovering log #281
+2026/03/16-20:03:40.902 5 Reusing old log /home/safooahmed/.config/google-chrome/Default/Local Storage/leveldb/000281.log 
+2026/03/16-20:04:40.910 5 Level-0 table #285: started
+2026/03/16-20:04:40.925 5 Level-0 table #285: 400110 bytes OK
+2026/03/16-20:04:40.930 5 Delete type=0 #281
+2026/03/16-20:04:40.931 5 Compacting 4@0 + 1@1 files
+2026/03/16-20:04:41.016 5 Generated table #286@0: 178 keys, 2492678 bytes
+2026/03/16-20:04:41.017 5 Compacted 4@0 + 1@1 files => 2492678 bytes
+2026/03/16-20:04:41.020 5 compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/03/16-20:04:41.022 5 Delete type=2 #282
+2026/03/16-20:04:41.022 5 Delete type=2 #278
+2026/03/16-20:04:41.022 5 Delete type=2 #285
+2026/03/16-20:04:41.022 5 Delete type=2 #276
+2026/03/16-20:04:41.022 5 Delete type=2 #280
+2026/03/16-21:09:38.139 7 Level-0 table #288: started
+2026/03/16-21:09:38.142 7 Level-0 table #288: 33724 bytes OK
+2026/03/16-21:09:38.145 7 Delete type=0 #284

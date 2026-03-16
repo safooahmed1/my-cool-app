@@ -1,0 +1,5 @@
+2026-03-16 20:39:56.684 [error] #46: https://api.github.com/copilot_internal/v2/token - error GET Offline
+2026-03-16 20:39:56.700 [error] #47: https://api.github.com/copilot_internal/v2/token - error GET Offline
+2026-03-16 20:39:56.711 [error] #48: https://api.github.com/copilot_internal/v2/token - error GET Offline
+2026-03-16 20:39:56.731 [error] #49: https://api.github.com/copilot_internal/v2/token - error GET Offline
+2026-03-16 20:41:43.622 [error] #50: https://main.vscode-cdn.net/extensions/chat.json - error GET Offline

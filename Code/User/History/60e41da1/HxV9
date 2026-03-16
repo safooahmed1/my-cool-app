@@ -1,0 +1,17 @@
+[urgency_low]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color4}"
+timeout = 4
+
+[urgency_normal]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color4}"
+timeout = 6
+
+[urgency_critical]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color1}"
+timeout = 0

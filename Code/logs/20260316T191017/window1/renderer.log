@@ -1,0 +1,5 @@
+2026-03-16 19:10:19.787 [info] Started local extension host with pid 398817.
+2026-03-16 19:10:22.891 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-16 19:10:23.410 [info] Settings Sync: Account status changed from uninitialized to available
+2026-03-16 19:10:24.463 [info] [perf] Render performance baseline is 63ms
+2026-03-16 20:03:10.941 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.workingCopyHistory

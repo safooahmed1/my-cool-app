@@ -1,0 +1,27 @@
+[global]
+frame_width = 2
+corner_radius = 10
+separator_height = 2
+
+font = JetBrainsMono Nerd Font 10
+format = "<b>%s</b>\n%b"
+
+[urgency_low]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color4}"
+timeout = 4
+
+[urgency_normal]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color5}"
+timeout = 6
+
+[urgency_critical]
+background = "{background}"
+foreground = "{foreground}"
+highlight = "{color1}"
+frame_color = "{color1}"
+timeout = 0
+

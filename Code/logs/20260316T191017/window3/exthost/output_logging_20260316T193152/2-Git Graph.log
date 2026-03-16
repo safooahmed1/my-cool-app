@@ -1,0 +1,7 @@
+[2026-03-16 19:31:53.931] Starting Git Graph ...
+[2026-03-16 19:31:54.038] Using git (version: 2.53.0)
+[2026-03-16 19:31:54.094] Started Git Graph - Ready to use!
+[2026-03-16 19:31:54.096] Searching workspace for new repos ...
+[2026-03-16 19:31:54.104] > git rev-parse --show-toplevel
+[2026-03-16 19:31:54.333] Completed searching workspace for new repos
+[2026-03-16 19:31:54.351] Successfully set Visual Studio Code Context "git-graph:codiconsSupported" to "true"

@@ -1,0 +1,10 @@
+[Added Associations]
+image/jpeg=gwenview-7.desktop;gwenview-4.desktop;gwenview-3.desktop;gwenview-2.desktop;gwenview.desktop;
+image/png=/home/safooahmed/.local/share/applications/gwenview-13.desktop;
+
+[Default Applications]
+text/html=google-chrome.desktop
+x-scheme-handler/about=google-chrome.desktop
+x-scheme-handler/http=google-chrome.desktop
+x-scheme-handler/https=google-chrome.desktop
+x-scheme-handler/unknown=google-chrome.desktop

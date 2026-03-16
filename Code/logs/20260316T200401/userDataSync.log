@@ -1,0 +1,189 @@
+2026-03-16 20:04:04.645 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2026-03-16 20:04:04.645 [info] [AutoSync] Enabled.
+2026-03-16 20:04:04.645 [info] [AutoSync] Suspended until auth token is available.
+2026-03-16 20:04:06.345 [info] [AutoSync] Triggered by Interval
+2026-03-16 20:04:06.345 [info] Sync started.
+2026-03-16 20:04:07.824 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 20:04:07.942 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 20:04:07.957 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 20:04:07.965 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 20:04:07.970 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 20:04:07.979 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 20:04:08.069 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 20:04:08.080 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 20:04:08.087 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 20:04:08.091 [info] Sync done. Took 1751ms
+2026-03-16 20:04:36.128 [info] [AutoSync] Triggered by Activity
+2026-03-16 20:04:36.129 [info] Sync started.
+2026-03-16 20:04:36.318 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 20:04:36.370 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 20:04:36.375 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 20:04:36.381 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 20:04:36.387 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 20:04:36.394 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 20:04:36.598 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 20:04:36.600 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 20:04:36.602 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 20:04:36.604 [info] Sync done. Took 481ms
+2026-03-16 20:04:49.544 [info] [AutoSync] Triggered by Activity
+2026-03-16 20:04:49.544 [info] Sync started.
+2026-03-16 20:04:49.866 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 20:04:49.913 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 20:04:49.919 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 20:04:49.926 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 20:04:49.934 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 20:04:49.943 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 20:04:50.068 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 20:04:50.090 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 20:04:50.097 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 20:04:50.112 [info] Sync done. Took 569ms
+2026-03-16 20:05:00.273 [info] [AutoSync] Triggered by Activity
+2026-03-16 20:05:00.274 [info] Sync started.
+2026-03-16 20:05:00.413 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 20:05:00.453 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 20:05:00.459 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 20:05:00.463 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 20:05:00.467 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 20:05:00.471 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 20:05:00.530 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 20:05:00.533 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 20:05:00.535 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 20:05:00.537 [info] Sync done. Took 267ms
+2026-03-16 20:05:12.966 [info] [AutoSync] Triggered by Activity
+2026-03-16 20:05:12.967 [info] Sync started.
+2026-03-16 20:05:13.159 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 20:05:13.235 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 20:05:13.246 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 20:05:13.260 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 20:05:13.278 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 20:05:13.294 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 20:05:13.452 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 20:05:13.457 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 20:05:13.459 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 20:05:13.463 [info] Sync done. Took 497ms
+2026-03-16 20:39:57.470 [info] [AutoSync] Triggered by Activity
+2026-03-16 20:39:57.471 [info] Sync started.
+2026-03-16 20:39:57.498 [info] Request failed https://vscode-sync.trafficmanager.net/v1/manifest
+2026-03-16 20:39:57.500 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at da.request (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:25854)
+    at async da.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:22598)
+    at async Ea.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:155470)
+    at async o.createAndRunSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12844)
+    at async o.doSync (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12355)
+2026-03-16 20:39:57.501 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at da.request (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:25854)
+    at async da.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:22598)
+    at async Ea.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:155470)
+    at async o.createAndRunSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12844)
+    at async o.doSync (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12355)
+2026-03-16 21:06:33.407 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:06:33.408 [info] Sync started.
+2026-03-16 21:06:33.417 [info] Request failed https://vscode-sync.trafficmanager.net/v1/manifest
+2026-03-16 21:06:33.417 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at da.request (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:25854)
+    at async da.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:22598)
+    at async Ea.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:155470)
+    at async o.createAndRunSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12844)
+    at async o.doSync (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12355)
+2026-03-16 21:06:33.418 [error] RequestFailed (UserDataSyncError) syncResource:unknown operationId:unknown: Connection refused for the request 'https://vscode-sync.trafficmanager.net/v1/manifest'.
+    at da.request (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:25854)
+    at async da.manifest (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:22598)
+    at async Ea.createSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:478:155470)
+    at async o.createAndRunSyncTask (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12844)
+    at async o.doSync (file:///opt/visual-studio-code/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:485:12355)
+2026-03-16 21:09:04.822 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:09:04.822 [info] Sync started.
+2026-03-16 21:09:10.410 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:09:10.433 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:09:10.436 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:09:10.439 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:09:10.441 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:09:10.444 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:09:10.485 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:09:10.488 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:09:10.489 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:09:10.491 [info] Sync done. Took 5670ms
+2026-03-16 21:09:23.970 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:09:23.970 [info] Sync started.
+2026-03-16 21:09:24.081 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:09:24.118 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:09:24.130 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:09:24.138 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:09:24.141 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:09:24.146 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:09:24.196 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:09:24.199 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:09:24.200 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:09:24.201 [info] Sync done. Took 235ms
+2026-03-16 21:09:39.844 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:09:39.844 [info] Sync started.
+2026-03-16 21:09:39.951 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:09:40.003 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:09:40.010 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:09:40.016 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:09:40.021 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:09:40.029 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:09:40.117 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:09:40.129 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:09:40.130 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:09:40.131 [info] Sync done. Took 288ms
+2026-03-16 21:09:56.465 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:09:56.466 [info] Sync started.
+2026-03-16 21:09:56.570 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:09:56.623 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:09:56.628 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:09:56.636 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:09:56.640 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:09:56.645 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:09:56.692 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:09:56.694 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:09:56.697 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:09:56.699 [info] Sync done. Took 234ms
+2026-03-16 21:10:08.632 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:10:08.632 [info] Sync started.
+2026-03-16 21:10:08.738 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:10:08.775 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:10:08.778 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:10:08.781 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:10:08.786 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:10:08.792 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:10:08.840 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:10:08.845 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:10:08.846 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:10:08.849 [info] Sync done. Took 218ms
+2026-03-16 21:10:20.467 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:10:20.469 [info] Sync started.
+2026-03-16 21:10:20.570 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:10:20.602 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:10:20.604 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:10:20.610 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:10:20.614 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:10:20.618 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:10:20.670 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:10:20.674 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:10:20.677 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:10:20.679 [info] Sync done. Took 213ms
+2026-03-16 21:11:05.726 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:11:05.729 [info] Sync started.
+2026-03-16 21:11:05.998 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:11:06.071 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:11:06.104 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:11:06.113 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:11:06.117 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:11:06.120 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:11:06.162 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:11:06.164 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:11:06.166 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:11:06.167 [info] Sync done. Took 445ms
+2026-03-16 21:11:21.341 [info] [AutoSync] Triggered by Activity
+2026-03-16 21:11:21.341 [info] Sync started.
+2026-03-16 21:11:21.435 [info] Settings: No changes found during synchronizing settings.
+2026-03-16 21:11:21.459 [info] Keybindings: No changes found during synchronizing keybindings.
+2026-03-16 21:11:21.463 [info] Snippets: No changes found during synchronizing snippets.
+2026-03-16 21:11:21.466 [info] Tasks: No changes found during synchronizing tasks.
+2026-03-16 21:11:21.470 [info] Mcp: No changes found during synchronizing mcp.
+2026-03-16 21:11:21.474 [info] GlobalState: No changes found during synchronizing ui state.
+2026-03-16 21:11:21.513 [info] Extensions: No changes found during synchronizing extensions.
+2026-03-16 21:11:21.515 [info] Prompts: No changes found during synchronizing prompts.
+2026-03-16 21:11:21.516 [info] Profiles: No changes found during synchronizing profiles.
+2026-03-16 21:11:21.518 [info] Sync done. Took 178ms

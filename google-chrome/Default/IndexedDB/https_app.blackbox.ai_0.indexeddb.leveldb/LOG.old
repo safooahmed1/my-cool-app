@@ -1,0 +1,7 @@
+2026/03/15-07:53:26.378 32231 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_app.blackbox.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/15-07:53:26.380 32231 Recovering log #4
+2026/03/15-07:53:26.380 32231 Reusing old log /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_app.blackbox.ai_0.indexeddb.leveldb/000004.log 
+2026/03/15-07:53:26.756 32231 Level-0 table #8: started
+2026/03/15-07:53:26.758 32231 Level-0 table #8: 1616 bytes OK
+2026/03/15-07:53:26.760 32231 Delete type=0 #4
+2026/03/15-07:53:26.761 32231 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

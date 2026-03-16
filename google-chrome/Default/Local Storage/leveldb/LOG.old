@@ -1,0 +1,47 @@
+2026/03/16-19:06:46.929 5 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/Local Storage/leveldb/MANIFEST-000001
+2026/03/16-19:06:46.948 5 Recovering log #261
+2026/03/16-19:06:46.951 5 Reusing old log /home/safooahmed/.config/google-chrome/Default/Local Storage/leveldb/000261.log 
+2026/03/16-19:09:09.647 7 Level-0 table #265: started
+2026/03/16-19:09:09.666 7 Level-0 table #265: 394012 bytes OK
+2026/03/16-19:09:09.670 7 Delete type=0 #261
+2026/03/16-19:09:09.671 7 Compacting 4@0 + 2@1 files
+2026/03/16-19:09:09.733 7 Generated table #266@0: 178 keys, 2483079 bytes
+2026/03/16-19:09:09.737 7 Generated table #267@0: 355 keys, 51564 bytes
+2026/03/16-19:09:09.737 7 Compacted 4@0 + 2@1 files => 2534643 bytes
+2026/03/16-19:09:09.739 7 compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/03/16-19:09:09.740 7 Delete type=2 #256
+2026/03/16-19:09:09.740 7 Delete type=2 #260
+2026/03/16-19:09:09.740 7 Delete type=2 #265
+2026/03/16-19:09:09.740 7 Delete type=2 #258
+2026/03/16-19:09:09.740 7 Delete type=2 #262
+2026/03/16-19:09:09.740 7 Delete type=2 #255
+2026/03/16-19:17:10.212 7 Level-0 table #269: started
+2026/03/16-19:17:10.237 7 Level-0 table #269: 400293 bytes OK
+2026/03/16-19:17:10.243 7 Delete type=0 #264
+2026/03/16-19:26:44.421 7 Level-0 table #271: started
+2026/03/16-19:26:44.434 7 Level-0 table #271: 30800 bytes OK
+2026/03/16-19:26:44.441 7 Delete type=0 #268
+2026/03/16-19:29:20.216 7 Level-0 table #273: started
+2026/03/16-19:29:20.222 7 Level-0 table #273: 23781 bytes OK
+2026/03/16-19:29:20.231 7 Delete type=0 #270
+2026/03/16-19:30:14.433 7 Level-0 table #275: started
+2026/03/16-19:30:14.445 7 Level-0 table #275: 24909 bytes OK
+2026/03/16-19:30:14.450 7 Delete type=0 #272
+2026/03/16-19:30:14.451 7 Compacting 4@0 + 1@1 files
+2026/03/16-19:30:14.540 7 Generated table #276@0: 178 keys, 2491082 bytes
+2026/03/16-19:30:14.541 7 Compacted 4@0 + 1@1 files => 2491082 bytes
+2026/03/16-19:30:14.547 7 compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/03/16-19:30:14.549 7 Delete type=2 #275
+2026/03/16-19:30:14.549 7 Delete type=2 #269
+2026/03/16-19:30:14.549 7 Delete type=2 #266
+2026/03/16-19:30:14.549 7 Delete type=2 #271
+2026/03/16-19:30:14.549 7 Delete type=2 #273
+2026/03/16-19:35:40.058 7 Level-0 table #278: started
+2026/03/16-19:35:40.071 7 Level-0 table #278: 26339 bytes OK
+2026/03/16-19:35:40.077 7 Delete type=0 #274
+2026/03/16-19:40:42.758 7 Level-0 table #280: started
+2026/03/16-19:40:42.774 7 Level-0 table #280: 33191 bytes OK
+2026/03/16-19:40:42.779 7 Delete type=0 #277
+2026/03/16-20:02:18.801 5 Level-0 table #282: started
+2026/03/16-20:02:18.817 5 Level-0 table #282: 27755 bytes OK
+2026/03/16-20:02:18.823 5 Delete type=0 #279

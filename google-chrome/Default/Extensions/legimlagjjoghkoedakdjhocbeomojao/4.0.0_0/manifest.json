@@ -1,0 +1,37 @@
+{
+   "action": {
+      "default_icon": {
+         "32": "icons/icon_32.png"
+      },
+      "default_popup": "popup/popup.html",
+      "default_title": "PDM Integration"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "contentScripts/modal.css" ],
+      "js": [ "contentScripts/content.js" ],
+      "match_about_blank": true,
+      "matches": [ "https://*/*", "http://*/*", "file://*/*", "ftp://*/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+   },
+   "description": "Persepolis Download Manager Integration extension replaces default download manager of FireFox by Persepolis Download Manager.",
+   "homepage_url": "https://github.com/persepolisdm/Persepolis-WebExtension",
+   "host_permissions": [ "*://*/" ],
+   "icons": {
+      "128": "icons/icon_128.png",
+      "32": "icons/icon_32.png",
+      "48": "icons/icon_48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoCgWSDIitikIuLvTLERSUeSSRobagH6W9yZNsC+1+3XVX8Ae83ZPGbjuHhb4J2vQzSDfr2TiWeLya2z54JH2KCVTHdr++Mf8xlykobf83/HTu2LcQzI7RPb53KWgGMrEszuRQdxhSeYwogCR6BDQaRqRmBbsAg40VuLI53KtXrvESu3gNtDdIpG/S1EIxK6VnwXL+UXxVmPQxQ0tFyTX5R0tyBdbKAx7UwT9z8fQN4PP4QBHFzU4Pqrln66evdYb5NpZw9RAZxhLW4chk4kK2BMz4Ym10J1yOjvZ4w9MBHJsIn38EJSfYSDWOlUReZNoQXHN4J6UhMQbuWEZO6SbVwIDAQAB",
+   "manifest_version": 3,
+   "name": "Persepolis Download Manager Integration",
+   "permissions": [ "nativeMessaging", "contextMenus", "downloads", "cookies", "storage", "scripting" ],
+   "short_name": "Persepolis",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.0.0"
+}

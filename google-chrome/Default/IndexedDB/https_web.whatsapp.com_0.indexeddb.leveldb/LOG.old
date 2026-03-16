@@ -1,0 +1,6 @@
+2026/03/13-22:14:44.813 12b9 Creating DB /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/03/13-22:14:44.819 12b9 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/13-22:23:04.028 12bb Level-0 table #5: started
+2026/03/13-22:23:04.052 12bb Level-0 table #5: 201441 bytes OK
+2026/03/13-22:23:04.056 12bb Delete type=0 #3
+2026/03/13-22:23:04.057 12bb Manual compaction at level-0 from (begin) .. (end); will stop at (end)

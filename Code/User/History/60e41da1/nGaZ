@@ -1,0 +1,17 @@
+#!/bin/bash
+
+# ... (جزء الـ Rofi و الـ SWWW اللي عندك زي ما هو) ...
+
+# 1. تشغيل Pywal وتأكيد تحديث الـ Templates
+wal -q -i "$FULL_PATH"
+
+# 2. ريستارت Dunst باستخدام الملف اللي Pywal صنعه "حالا"
+killall dunst
+dunst -config "$HOME/.cache/wal/dunstrc" &
+
+# 3. الباقي بتاع الـ Waybar والـ Terminal
+killall -SIGUSR2 waybar
+cat "$HOME/.cache/wal/sequences"
+
+# 4. التنبيه (هنا بقى المفروض يظهر بالألوان)
+notify-send -u low -i "$FULL_PATH" "Wallpaper Updated" "Colors Synced! 🚀"

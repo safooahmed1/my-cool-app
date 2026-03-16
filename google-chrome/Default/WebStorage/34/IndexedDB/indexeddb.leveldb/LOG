@@ -1,0 +1,6 @@
+2026/03/16-04:28:20.818 42ef7 Creating DB /home/safooahmed/.config/google-chrome/Default/WebStorage/34/IndexedDB/indexeddb.leveldb since it was missing.
+2026/03/16-04:28:20.828 42ef7 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/WebStorage/34/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/03/16-04:28:25.415 42efb Level-0 table #5: started
+2026/03/16-04:28:25.418 42efb Level-0 table #5: 369 bytes OK
+2026/03/16-04:28:25.422 42efb Delete type=0 #3
+2026/03/16-04:28:25.422 42efb Manual compaction at level-0 from (begin) .. (end); will stop at (end)

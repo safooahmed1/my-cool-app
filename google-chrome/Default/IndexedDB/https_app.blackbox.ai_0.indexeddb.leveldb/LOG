@@ -1,0 +1,35 @@
+2026/03/15-07:53:35.921 32233 Reusing MANIFEST /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_app.blackbox.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/15-07:53:35.922 32233 Recovering log #7
+2026/03/15-07:53:35.922 32233 Reusing old log /home/safooahmed/.config/google-chrome/Default/IndexedDB/https_app.blackbox.ai_0.indexeddb.leveldb/000007.log 
+2026/03/15-07:53:35.982 32240 Level-0 table #11: started
+2026/03/15-07:53:35.991 32240 Level-0 table #11: 662 bytes OK
+2026/03/15-07:53:35.995 32240 Delete type=0 #7
+2026/03/15-07:53:35.996 32231 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x04\x00\x00\x05' @ 97 : 1
+2026/03/15-07:53:35.996 32231 Compacting 1@0 + 1@1 files
+2026/03/15-07:53:35.999 32231 Generated table #12@0: 35 keys, 1197 bytes
+2026/03/15-07:53:35.999 32231 Compacted 1@0 + 1@1 files => 1197 bytes
+2026/03/15-07:53:36.002 32231 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/15-07:53:36.002 32231 Delete type=2 #11
+2026/03/15-07:53:36.002 32231 Manual compaction at level-0 from '\x00\x04\x00\x00\x05' @ 97 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/15-07:53:38.025 32231 Level-0 table #14: started
+2026/03/15-07:53:38.028 32231 Level-0 table #14: 684 bytes OK
+2026/03/15-07:53:38.031 32231 Delete type=2 #8
+2026/03/15-07:53:38.031 32231 Delete type=0 #10
+2026/03/15-07:53:38.031 32231 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 116 : 1
+2026/03/15-07:53:38.032 32231 Compacting 1@0 + 1@1 files
+2026/03/15-07:53:38.034 32231 Generated table #15@0: 39 keys, 1249 bytes
+2026/03/15-07:53:38.034 32231 Compacted 1@0 + 1@1 files => 1249 bytes
+2026/03/15-07:53:38.037 32231 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/15-07:53:38.037 32231 Delete type=2 #14
+2026/03/15-07:53:38.037 32240 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 116 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/15-07:54:03.393 32231 Level-0 table #17: started
+2026/03/15-07:54:03.395 32231 Level-0 table #17: 676 bytes OK
+2026/03/15-07:54:03.398 32231 Delete type=2 #12
+2026/03/15-07:54:03.398 32231 Delete type=0 #13
+2026/03/15-07:54:03.399 32231 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 135 : 1
+2026/03/15-07:54:03.399 32231 Compacting 1@0 + 1@1 files
+2026/03/15-07:54:03.401 32231 Generated table #18@0: 43 keys, 1265 bytes
+2026/03/15-07:54:03.402 32231 Compacted 1@0 + 1@1 files => 1265 bytes
+2026/03/15-07:54:03.404 32231 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/15-07:54:03.404 32231 Delete type=2 #17
+2026/03/15-07:54:03.405 32231 Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 135 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

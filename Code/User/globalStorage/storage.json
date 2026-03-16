@@ -1,0 +1,212 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "f29c27dbe2f2b5c28c8c6c5682df8c239024c1b740bfb3a31eacd0d417303cd7",
+    "telemetry.devDeviceId": "6fce6224-7594-47e6-9381-9913582bb05c",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1773684241854"
+            }
+        ]
+    },
+    "windowControlHeight": 30,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/safooahmed/.cache/wal": "__default__profile__",
+            "file:///home/safooahmed/.config/kitty": "__default__profile__",
+            "file:///home/safooahmed/.config/waybar": "__default__profile__",
+            "file:///home/safooahmed/.config/fastfetch": "__default__profile__",
+            "file:///home/safooahmed": "__default__profile__",
+            "file:///home/safooahmed/Downloads/fastfetch": "__default__profile__",
+            "file:///home/safooahmed/Downloads/dotfiles-repo/.config/hypr": "__default__profile__",
+            "file:///home/safooahmed/.config/hypr": "__default__profile__",
+            "file:///home/safooahmed/.config/rofi/snippet": "__default__profile__",
+            "file:///home/safooahmed/.config/rofi/clipboard": "__default__profile__",
+            "file:///home/safooahmed/MyCode/vimtutor": "__default__profile__",
+            "file:///usr/share/vim/vim92/tutor": "__default__profile__",
+            "file:///home/safooahmed/MyCode/final_project": "__default__profile__",
+            "file:///home/safooahmed/MyCode/test/final_project": "__default__profile__",
+            "file:///home/safooahmed/.config/rofi/emoji": "__default__profile__",
+            "file:///home/safooahmed/.config/rofi": "__default__profile__",
+            "file:///home/safooahmed/Downloads/mydotefile/config/kitty": "__default__profile__",
+            "file:///home/safooahmed/Downloads/mydotefile/config/hypr": "__default__profile__",
+            "file:///home/safooahmed/.config/fastfetch/New%20Folder": "__default__profile__",
+            "file:///home/safooahmed/Downloads/mydotefile/config/fastfetch": "__default__profile__",
+            "file:///home/safooahmed/Downloads/waybar-themes/config/V1": "__default__profile__",
+            "file:///home/safooahmed/Downloads/mydotefile/config/waybar": "__default__profile__",
+            "file:///home/safooahmed/.config/rofi/wifi": "__default__profile__",
+            "file:///home/safooahmed/.config/dunst": "__default__profile__",
+            "file:///home/safooahmed/.config/wal/templates": "__default__profile__",
+            "file:///home/safooahmed/Downloads/dotfiles-repo/.config/dunst": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1773684241854": "__default__profile__"
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/safooahmed/.config/Code/Backups/1773684241854",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 955,
+                "height": 507
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#191919",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#dac8be",
+            "background": "#191919",
+            "editorBackground": "#191919",
+            "titleBarBackground": "#191919",
+            "titleBarBorder": "#3b3b3b",
+            "activityBarBackground": "#191919",
+            "sideBarBackground": "#191919",
+            "statusBarBackground": "#191919",
+            "statusBarNoFolderBackground": "#68217a"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 30,
+            "activityBarWidth": 0,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 225,
+            "auxiliaryBarWidth": 170,
+            "workspaces": {
+                "5d1793f5c93e918e31c2f83f33dd223d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "a679ed50f28feca87d06a6eec5f8aa69": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "256da4adf0bcc54500c66e246109b37e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "754e998f485a0d594a5f3935fcb0c06f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0f10f236838174e2b33026ef0b284c5c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "ee447f8d25ff3c0eda26f6879e3c6692": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "b9fffee15585806ed2f0f2c9a08014ca": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d8c86a91f1bd9d48c75f99e853867ae5": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "cc9c4397b984de352440b03c820d171c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "283f582c3cc5a7b974d8a04b07f50dde": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "da6c4add6ad7dda5b24043187f0b1bff": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0309cc7343a6043c6a70f4557ee86158": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "3ac38d5cb5ca45c81e6b1da7ba0bf02c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "4b6b8b3370839aa7f0ce9b7a14f7565f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "a7832dc0e3ef39e2772f7b4860014fff": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "920d1ec8d6885465953b6feadefc7708": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d2a41fa901c4b7fff9318395fa02a05b": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "b9675e579ed90604707d16747c62139a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "be5940621f39153efb0d52225bd926db": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "28335cbc5db28dfd436cccc94fd656be": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "02c3992ecf8a0a1cebb3e1d901068cfc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "8765e082fb08c6ad0a342a432dffe6d4": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "7bdf0b63575d9b5ccf7b8346ad7eaf96": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "699077becc5fe76e5bbbaeb4db5279e3": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "31033533313de41e456afe31d8d75cae": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "173845b9b0524a46aafe7a1abd02171d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "2d3340f84c4b4ef2109349161eee060a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "dec9dceaf59e73a8f9cc51a1b3158859": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "dd3a5f45b65a25faa0cd2ce41b5ca6c0": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}
